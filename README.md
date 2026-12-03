@@ -49,6 +49,7 @@ I like taking an idea from a rough sketch to a working application. My journey a
 <em>My philosophy: stay curious, build fearlessly, and make every iteration better than the last.</em>
 </blockquote>
 
+
 <!-- ═══════════════ 02 / PROJECT LAB ═══════════════ -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8b5cf6,50:22d3ee,100:ec4899" width="100%" />
@@ -61,29 +62,36 @@ I like taking an idea from a rough sketch to a working application. My journey a
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">01. INTELLISCREEN</h3>
+<h3 align="center">01. SMARTTASK</h3>
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/AI-POWERED-312e81?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/MOBILE-APP-164e63?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/FULL--STACK-APPLICATION-164e63?style=for-the-badge&logo=react&logoColor=white"/>
 
 </div>
 
-**Learning support, powered by AI.**
+**Turning conversations into actionable tasks.**
 
-A multimodal mobile application for preliminary screening and progress monitoring of dyslexia and dysgraphia in children.
+An AI-driven administrative dashboard that transforms meeting audio into structured tasks using speech transcription and AI-powered task extraction.
 
 **Inside the system**
 
-- ✍️ Computer vision and handwriting analysis.
-- 🎙️ Reading assessment and speech processing.
-- 🧩 Phonological awareness, naming speed, and memory tasks.
-- 📈 Progress tracking and adaptive assessment.
+- 🎧 Meeting audio transcription using Deepgram.
+- 🤖 Intelligent task extraction using Gemini AI.
+- 📋 React dashboard for task management.
+- 🗄️ Database-backed task storage and management.
 
-<sub>FLUTTER · DART · PYTHON · OPENCV · ML</sub>
+<sub>REACT · NODE.JS · DEEPGRAM · GEMINI AI · NEON POSTGRESQL</sub>
+
+<div align="center">
+
+<a href="https://github.com/binetasaju/Smart_Task"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-0891b2?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</div>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3 align="center">02. TRAVELVERSE</h3>
@@ -116,34 +124,44 @@ A full-stack travel platform built around responsive interfaces, backend service
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2" valign="top">
 
-<h3 align="center">03. AUTOMATION LAB</h3>
+<h3 align="center">03. SKILL TRACKER SYSTEM</h3>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/RPA-AUTOMATION-5b21b6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI-AGENT_WORKFLOWS-9d174d?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WEB-APPLICATION-164e63?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/DATA-VERIFICATION-5b21b6?style=for-the-badge"/>
 
 </div>
 
-**Less repetitive work. More intelligent workflows.**
+**Making skills visible. Making credentials verifiable.**
 
-My exploration of robotic process automation and AI-assisted workflows through my Agentic AI internship at Finesse Direct.
+A web application designed to manage student skill records and validate teacher credentials through certificate uploads and verification.
 
-| Focus area | What I explored |
-|---|---|
-| Bot architecture | Parent-child bots and lifecycle workflows |
-| Integration | APIs and web services |
-| Automation | Automation Anywhere A360 |
-| AI workflows | Agent-based automation concepts |
+**Inside the system**
+
+- 🎓 Student skill record management.
+- 📄 Certificate upload functionality.
+- ✅ Teacher credential validation and verification.
+- 🗄️ SQLite-based data management.
+
+<sub>HTML · CSS · JAVASCRIPT · SQLITE</sub>
+
+<div align="center">
+
+<a href="https://github.com/binetasaju/skill-tracker-final"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-0891b2?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</div>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>◉ Three areas of exploration. One goal: build useful technology.</sub></p>
+<p align="center"><sub>◉ Three projects. Three different problem spaces. One goal: build useful technology.</sub></p>
+
 
 <!-- ═══════════════ 03 / EXPERIENCE TIMELINE ═══════════════ -->
 
