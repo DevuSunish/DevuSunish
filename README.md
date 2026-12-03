@@ -50,6 +50,7 @@ I like taking an idea from a rough sketch to a working application. My journey a
 </blockquote>
 
 
+
 <!-- ═══════════════ 02 / PROJECT LAB ═══════════════ -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8b5cf6,50:22d3ee,100:ec4899" width="100%" />
@@ -86,7 +87,9 @@ An AI-driven administrative dashboard that transforms meeting audio into structu
 
 <div align="center">
 
-<a href="https://github.com/binetasaju/Smart_Task"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-0891b2?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/DevuSunish/smart_task_management">
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-0891b2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -118,7 +121,9 @@ A full-stack travel platform built around responsive interfaces, backend service
 
 <div align="center">
 
-<a href="https://github.com/DevuSunish/TravelVerse"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-0891b2?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/DevuSunish/TravelVerse">
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-0891b2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -152,7 +157,9 @@ A web application designed to manage student skill records and validate teacher 
 
 <div align="center">
 
-<a href="https://github.com/binetasaju/skill-tracker-final"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-0891b2?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/DevuSunish/skill-tracker-modified">
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-0891b2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -161,6 +168,7 @@ A web application designed to manage student skill records and validate teacher 
 </table>
 
 <p align="center"><sub>◉ Three projects. Three different problem spaces. One goal: build useful technology.</sub></p>
+
 
 
 <!-- ═══════════════ 03 / EXPERIENCE TIMELINE ═══════════════ -->
